@@ -1,4 +1,5 @@
 import { Heebo, Rubik } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const heebo = Heebo({
@@ -24,6 +25,7 @@ export default function RootLayout({ children }) {
       >
         {children}
       </body>
+      <Script src="https://kit.fontawesome.com/e8eb8b6e24.js" crossorigin="anonymous" />
     </html>
   );
 }
