@@ -3,19 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  --accent-color: #B71C1C;
+    --accent2-color: #8B0000;
+    --accent3-color: #5D0000;
+    --accent4-color: #1A1A1A;
+    --primary-color: #B71C1C;
+    --dark-text-color: #1A1A1A;
+    --gray-text-color: #616161;
+    --button-padding-x: 16px;
+    --button-padding-y: 11px;
+    --font-family-body: Rubik;
+    --light-text-color: #FAFAFA;
+    --dark-border-color: #212121;
+    --light-border-color: #9E9E9E;
+    --font-family-heading: Heebo;
+    --button-rounded-radius: 6px;
+    --dark-background-color: #121212;
+    --light-background-color: #E0E0E0;
+    --medium-background-color: #424242;
+    --primary-button-bg-color: #8B0000;
+    --primary-button-text-color: #FFFFFF;
+    --secondary-button-bg-color: #212121;
+    --secondary-button-text-color: #FFFFFF;
+    --primary-button-hover-bg-color: #5D0000;
+    --primary-button-hover-text-color: #FAFAFA;
+    --secondary-button-hover-bg-color: #111111;
+    --secondary-button-hover-text-color: #F5F5F5;
 }
