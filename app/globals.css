@@ -30,3 +30,7 @@
     --secondary-button-hover-bg-color: #111111;
     --secondary-button-hover-text-color: #F5F5F5;
 }
+
+.service-bg {
+  background-image: url('./assets/images/service-3.webp');
+}
