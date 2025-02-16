@@ -1,4 +1,5 @@
 import About from "./components/About";
+import Contact from "./components/Contact";
 import Cta from "./components/Cta";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
@@ -15,6 +16,7 @@ export default function Home() {
     <Cta />
     <Services />
     <Testimonial />
+    <Contact />
     <Footer />
     </>
   );
