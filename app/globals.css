@@ -3,34 +3,61 @@
 @tailwind utilities;
 
 :root {
-  --accent-color: #B71C1C;
-    --accent2-color: #8B0000;
-    --accent3-color: #5D0000;
-    --accent4-color: #1A1A1A;
-    --primary-color: #B71C1C;
-    --dark-text-color: #1A1A1A;
-    --gray-text-color: #616161;
-    --button-padding-x: 16px;
-    --button-padding-y: 11px;
-    --font-family-body: Rubik;
-    --light-text-color: #FAFAFA;
-    --dark-border-color: #212121;
-    --light-border-color: #9E9E9E;
-    --font-family-heading: Heebo;
-    --button-rounded-radius: 6px;
-    --dark-background-color: #121212;
-    --light-background-color: #E0E0E0;
-    --medium-background-color: #424242;
-    --primary-button-bg-color: #8B0000;
-    --primary-button-text-color: #FFFFFF;
-    --secondary-button-bg-color: #212121;
-    --secondary-button-text-color: #FFFFFF;
-    --primary-button-hover-bg-color: #5D0000;
-    --primary-button-hover-text-color: #FAFAFA;
-    --secondary-button-hover-bg-color: #111111;
-    --secondary-button-hover-text-color: #F5F5F5;
+  --accent-color: #b71c1c;
+  --accent2-color: #8b0000;
+  --accent3-color: #d4a017;
+  --accent4-color: #1a1a1a;
+  --primary-color: #b71c1c;
+  --dark-text-color: #1a1a1a;
+  --gray-text-color: #5c5c5c;
+  --button-padding-x: 20px;
+  --button-padding-y: 12px;
+  --font-family-body: var(--font-rubik);
+  --light-text-color: #fafafa;
+  --dark-border-color: #212121;
+  --light-border-color: #d4d4d4;
+  --font-family-heading: var(--font-heebo);
+  --button-rounded-radius: 6px;
+  --dark-background-color: #121212;
+  --light-background-color: #f7f5f3;
+  --medium-background-color: #e8dfd8;
+  --primary-button-bg-color: #b71c1c;
+  --primary-button-text-color: #ffffff;
+  --secondary-button-bg-color: #ffffff;
+  --secondary-button-text-color: #1a1a1a;
+  --primary-button-hover-bg-color: #8b0000;
+  --primary-button-hover-text-color: #ffffff;
+  --secondary-button-hover-bg-color: #f0f0f0;
+  --secondary-button-hover-text-color: #1a1a1a;
+}
+
+body {
+  font-family: var(--font-family-body), Arial, Helvetica, sans-serif;
+  color: var(--dark-text-color);
 }
 
 .service-bg {
-  background-image: url('./assets/images/service-3.webp');
+  background-image: url("./assets/images/service-3.webp");
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#about,
+#services,
+#testimonials,
+#contact {
+  scroll-margin-top: 80px;
+}
+
+@keyframes riseIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }

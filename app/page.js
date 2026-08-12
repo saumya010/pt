@@ -1,4 +1,5 @@
 import About from "./components/About";
+import BookingBar from "./components/BookingBar";
 import Contact from "./components/Contact";
 import Cta from "./components/Cta";
 import Footer from "./components/Footer";
@@ -10,14 +11,15 @@ import Testimonial from "./components/Testimonial";
 export default function Home() {
   return (
     <>
-    <Header />
-    <Hero />
-    <About />
-    <Cta />
-    <Services />
-    <Testimonial />
-    <Contact />
-    <Footer />
+      <Header />
+      <Hero />
+      <About />
+      <Services />
+      <Cta />
+      <Testimonial />
+      <Contact />
+      <Footer />
+      <BookingBar />
     </>
   );
 }
